@@ -1,60 +1,27 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:3a1c71,100:ff2a6d&height=220&section=header&text=Gh0st2222&fontColor=05d9e8&fontSize=60&fontAlignY=38&desc=//%20the%20wired&descColor=ff2a6d&descSize=20&descAlignY=60&animation=fadeIn" alt="header" />
+<img src="assets/header.svg" width="100%" alt="Gh0st2222 - the wired" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=1200&color=05D9E8&center=true&vCenter=true&width=640&height=50&lines=present+day.;present+time.;no+matter+where+you+go+everyone+is+connected.;connection+established." alt="typing" />
+<img src="assets/terminal.svg" width="100%" alt="terminal: gh0sting, dev sometimes, chill guy always. Discord DMs open for work." />
 
-</div>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-<!--
-LAIN IMAGE (optional)
-1. In this repo click Add file > Upload files and upload your gif as lain.gif
-2. Delete the first and last line of this block (the two comment lines) so the image shows
+<img src="assets/cards.svg" width="100%" alt="Identity: Gh0st2222. Availability: open for work, Discord DMs." />
 
-<div align="center">
-  <img src="lain.gif" width="420" alt="lain" />
-</div>
--->
+<img src="assets/divider.svg" width="100%" alt="" />
 
-<br>
-
-```text
-$ telnet wired.local
-Trying 127.0.0.1...
-Connected to the wired.
-
-login: Gh0st2222
-> identity ........ verified
-> layer ........... 07
-> status .......... online
-
-present day. present time.
-```
-
-<br>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Gh0st2222&show_icons=true&hide_border=false&bg_color=0d0221&title_color=05d9e8&text_color=d1d7e0&icon_color=ff2a6d&border_color=3a1c71" width="49%" alt="stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gh0st2222&layout=compact&bg_color=0d0221&title_color=05d9e8&text_color=d1d7e0&border_color=3a1c71" width="49%" alt="languages" />
-
-<br>
-
-<img src="https://streak-stats.demolab.com?user=Gh0st2222&theme=outrun&hide_border=true" alt="streak" />
+<a href="https://github.com/Gh0st2222">
+  <img src="https://streak-stats.demolab.com?user=Gh0st2222&background=0B0B14&border=3A0F1C&stroke=3A0F1C&ring=FF1F4B&fire=FF1F4B&currStreakNum=FFFFFF&sideNums=DFE3F0&currStreakLabel=00E5FF&sideLabels=6B7390&dates=6B7390&border_radius=8" alt="contribution streak" />
+</a>
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=Gh0st2222&label=connections&color=ff2a6d&style=flat-square" alt="views" />
+<img src="https://img.shields.io/badge/STATUS-OPEN_FOR_WORK-ff1f4b?style=for-the-badge&labelColor=0b0b14" alt="status: open for work" />
+<img src="https://img.shields.io/badge/DISCORD-DMs_OPEN-00e5ff?style=for-the-badge&logo=discord&logoColor=white&labelColor=0b0b14" alt="Discord DMs open" />
+<img src="https://komarev.com/ghpvc/?username=Gh0st2222&label=CONNECTIONS&color=ff1f4b&style=for-the-badge" alt="profile views" />
+
+<br><br>
+
+<img src="assets/footer.svg" width="100%" alt="connection stable - see you in the wired" />
 
 </div>
-
-<!--
-CONTRIBUTION SNAKE (optional)
-Add the snake workflow first and run it once, then delete the first and last line of this block (the two comment lines).
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Gh0st2222/Gh0st2222/output/github-snake-cyber.svg" alt="snake" />
-</div>
--->
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2a6d,50:3a1c71,100:0d0221&height=120&section=footer" width="100%" alt="footer" />
