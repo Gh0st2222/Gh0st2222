@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="1000" height="340" role="img" aria-label="Gh0st2222 - the wired">
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05050a"/><stop offset="1" stop-color="#16050f"/></linearGradient>
-<radialGradient id="sun" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ff1f4b" stop-opacity=".45"/><stop offset="1" stop-color="#ff1f4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#010a04"/><stop offset="1" stop-color="#03180b"/></linearGradient>
+<radialGradient id="sun" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#00ff66" stop-opacity=".38"/><stop offset="1" stop-color="#00ff66" stop-opacity="0"/></radialGradient>
 <linearGradient id="band" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
 <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity=".4"/></pattern>
 <clipPath id="frame"><rect width="1000" height="340" rx="10"/></clipPath>
@@ -19,87 +19,87 @@
 <g clip-path="url(#frame)">
 <rect width="1000" height="340" fill="url(#bg)"/>
 <circle cx="830" cy="150" r="200" fill="url(#sun)"/>
-<g><line x1="0" y1="246.0" x2="1000" y2="246.0" stroke="#ff1f4b" stroke-opacity=".38"/>
-<line x1="0" y1="247.7" x2="1000" y2="247.7" stroke="#ff1f4b" stroke-opacity=".38"/>
-<line x1="0" y1="252.9" x2="1000" y2="252.9" stroke="#ff1f4b" stroke-opacity=".38"/>
-<line x1="0" y1="261.5" x2="1000" y2="261.5" stroke="#ff1f4b" stroke-opacity=".38"/>
-<line x1="0" y1="273.6" x2="1000" y2="273.6" stroke="#ff1f4b" stroke-opacity=".38"/>
-<line x1="0" y1="289.1" x2="1000" y2="289.1" stroke="#ff1f4b" stroke-opacity=".38"/>
-<line x1="0" y1="308.0" x2="1000" y2="308.0" stroke="#ff1f4b" stroke-opacity=".38"/>
-<line x1="244" y1="246" x2="-1100" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="260" y1="246" x2="-1000" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="276" y1="246" x2="-900" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="292" y1="246" x2="-800" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="308" y1="246" x2="-700" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="324" y1="246" x2="-600" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="340" y1="246" x2="-500" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="356" y1="246" x2="-400" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="372" y1="246" x2="-300" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="388" y1="246" x2="-200" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="404" y1="246" x2="-100" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="420" y1="246" x2="0" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="436" y1="246" x2="100" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="452" y1="246" x2="200" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="468" y1="246" x2="300" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="484" y1="246" x2="400" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="500" y1="246" x2="500" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="516" y1="246" x2="600" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="532" y1="246" x2="700" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="548" y1="246" x2="800" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="564" y1="246" x2="900" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="580" y1="246" x2="1000" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="596" y1="246" x2="1100" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="612" y1="246" x2="1200" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="628" y1="246" x2="1300" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="644" y1="246" x2="1400" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="660" y1="246" x2="1500" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="676" y1="246" x2="1600" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="692" y1="246" x2="1700" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="708" y1="246" x2="1800" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="724" y1="246" x2="1900" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="740" y1="246" x2="2000" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/>
-<line x1="756" y1="246" x2="2100" y2="308" stroke="#ff1f4b" stroke-opacity=".28"/></g>
-<line x1="0" y1="246" x2="1000" y2="246" stroke="#00e5ff" stroke-width="1.5" filter="url(#glow)"/>
+<g><line x1="0" y1="246.0" x2="1000" y2="246.0" stroke="#00ff66" stroke-opacity=".38"/>
+<line x1="0" y1="247.7" x2="1000" y2="247.7" stroke="#00ff66" stroke-opacity=".38"/>
+<line x1="0" y1="252.9" x2="1000" y2="252.9" stroke="#00ff66" stroke-opacity=".38"/>
+<line x1="0" y1="261.5" x2="1000" y2="261.5" stroke="#00ff66" stroke-opacity=".38"/>
+<line x1="0" y1="273.6" x2="1000" y2="273.6" stroke="#00ff66" stroke-opacity=".38"/>
+<line x1="0" y1="289.1" x2="1000" y2="289.1" stroke="#00ff66" stroke-opacity=".38"/>
+<line x1="0" y1="308.0" x2="1000" y2="308.0" stroke="#00ff66" stroke-opacity=".38"/>
+<line x1="244" y1="246" x2="-1100" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="260" y1="246" x2="-1000" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="276" y1="246" x2="-900" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="292" y1="246" x2="-800" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="308" y1="246" x2="-700" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="324" y1="246" x2="-600" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="340" y1="246" x2="-500" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="356" y1="246" x2="-400" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="372" y1="246" x2="-300" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="388" y1="246" x2="-200" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="404" y1="246" x2="-100" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="420" y1="246" x2="0" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="436" y1="246" x2="100" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="452" y1="246" x2="200" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="468" y1="246" x2="300" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="484" y1="246" x2="400" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="500" y1="246" x2="500" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="516" y1="246" x2="600" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="532" y1="246" x2="700" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="548" y1="246" x2="800" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="564" y1="246" x2="900" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="580" y1="246" x2="1000" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="596" y1="246" x2="1100" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="612" y1="246" x2="1200" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="628" y1="246" x2="1300" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="644" y1="246" x2="1400" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="660" y1="246" x2="1500" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="676" y1="246" x2="1600" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="692" y1="246" x2="1700" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="708" y1="246" x2="1800" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="724" y1="246" x2="1900" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="740" y1="246" x2="2000" y2="308" stroke="#00ff66" stroke-opacity=".28"/>
+<line x1="756" y1="246" x2="2100" y2="308" stroke="#00ff66" stroke-opacity=".28"/></g>
+<line x1="0" y1="246" x2="1000" y2="246" stroke="#b6ffd3" stroke-width="1.5" filter="url(#glow)"/>
 
 <g transform="translate(830 150)">
-  <circle r="100" fill="none" stroke="#00e5ff" stroke-opacity=".55" stroke-dasharray="2 8"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="60s" repeatCount="indefinite"/></circle>
-  <circle r="78" fill="none" stroke="#ff1f4b" stroke-opacity=".8" stroke-width="2" stroke-dasharray="34 12 4 12"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="28s" repeatCount="indefinite"/></circle>
-  <circle r="54" fill="none" stroke="#00e5ff" stroke-opacity=".45" stroke-width="1.5"/>
-  <line x1="-118" y1="0" x2="118" y2="0" stroke="#00e5ff" stroke-opacity=".25"/>
-  <line x1="0" y1="-118" x2="0" y2="118" stroke="#00e5ff" stroke-opacity=".25"/>
-  <text y="-16" text-anchor="middle" font-size="10" letter-spacing="4" fill="#6b7390">LAYER</text>
+  <circle r="100" fill="none" stroke="#b6ffd3" stroke-opacity=".55" stroke-dasharray="2 8"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="60s" repeatCount="indefinite"/></circle>
+  <circle r="78" fill="none" stroke="#00ff66" stroke-opacity=".8" stroke-width="2" stroke-dasharray="34 12 4 12"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="28s" repeatCount="indefinite"/></circle>
+  <circle r="54" fill="none" stroke="#b6ffd3" stroke-opacity=".45" stroke-width="1.5"/>
+  <line x1="-118" y1="0" x2="118" y2="0" stroke="#b6ffd3" stroke-opacity=".25"/>
+  <line x1="0" y1="-118" x2="0" y2="118" stroke="#b6ffd3" stroke-opacity=".25"/>
+  <text y="-16" text-anchor="middle" font-size="10" letter-spacing="4" fill="#4f8a66">LAYER</text>
   <text y="22" text-anchor="middle" font-size="40" font-weight="700" fill="#fff" fill-opacity=".92">07</text>
 </g>
 
-<text x="28" y="36" font-size="12" letter-spacing="2" fill="#6b7390">NAVI://GH0ST2222</text>
-<text x="770" y="36" font-size="12" letter-spacing="2" fill="#6b7390">LAYER 07</text>
-<circle cx="862" cy="32" r="4" fill="#ff1f4b"><animate attributeName="opacity" values="1;0.15;1" dur="1.4s" repeatCount="indefinite"/></circle>
-<text x="874" y="36" font-size="12" letter-spacing="2" fill="#00e5ff">ONLINE</text>
+<text x="28" y="36" font-size="12" letter-spacing="2" fill="#4f8a66">NAVI://GH0ST2222</text>
+<text x="770" y="36" font-size="12" letter-spacing="2" fill="#4f8a66">LAYER 07</text>
+<circle cx="862" cy="32" r="4" fill="#00ff66"><animate attributeName="opacity" values="1;0.15;1" dur="1.4s" repeatCount="indefinite"/></circle>
+<text x="874" y="36" font-size="12" letter-spacing="2" fill="#b6ffd3">ONLINE</text>
 
-<text x="60" y="90" font-size="16" letter-spacing="7" fill="#ff1f4b">// THE WIRED</text>
+<text x="60" y="90" font-size="16" letter-spacing="7" fill="#00ff66">// THE WIRED</text>
 
 <g font-size="88" font-weight="800" letter-spacing="1">
-  <text class="t r" x="56" y="172" fill="#ff1f4b" fill-opacity=".9">Gh0st2222</text>
-  <text class="t c" x="56" y="172" fill="#00e5ff" fill-opacity=".9" filter="url(#glow)">Gh0st2222</text>
-  <text class="t m" x="56" y="172" fill="#f4f6ff">Gh0st2222</text>
+  <text class="t r" x="56" y="172" fill="#009a3e" fill-opacity=".95">Gh0st2222</text>
+  <text class="t c" x="56" y="172" fill="#b6ffd3" fill-opacity=".9" filter="url(#glow)">Gh0st2222</text>
+  <text class="t m" x="56" y="172" fill="#eafff1">Gh0st2222</text>
 </g>
 
-<g clip-path="url(#sub)"><text x="60" y="208" font-size="22" fill="#00e5ff" xml:space="preserve">&gt; present day. present time.</text></g>
-<rect x="434.832" y="190" width="11" height="22" fill="#00e5ff" opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="10s" repeatCount="indefinite" keyTimes="0.0;0.28;0.33;0.38;0.43;0.48;0.53;0.58;0.63;0.68;0.73;0.78;0.83;0.88;0.93;0.98" values="0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1"/></rect>
-<text x="60" y="234" font-size="14" fill="#6b7390" letter-spacing="1">dev, sometimes. chill guy, always.</text>
+<g clip-path="url(#sub)"><text x="60" y="208" font-size="22" fill="#b6ffd3" xml:space="preserve">&gt; present day. present time.</text></g>
+<rect x="434.832" y="190" width="11" height="22" fill="#b6ffd3" opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="10s" repeatCount="indefinite" keyTimes="0.0;0.28;0.33;0.38;0.43;0.48;0.53;0.58;0.63;0.68;0.73;0.78;0.83;0.88;0.93;0.98" values="0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1"/></rect>
+<text x="60" y="234" font-size="14" fill="#4f8a66" letter-spacing="1">dev, sometimes. chill guy, always.</text>
 
 <rect width="1000" height="340" fill="url(#scan)"/>
 <rect width="1000" height="70" y="-70" fill="url(#band)"><animate attributeName="y" from="-70" to="340" dur="5s" repeatCount="indefinite"/></rect>
 
-<rect y="308" width="1000" height="32" fill="#08080f"/>
-<line x1="0" y1="308.5" x2="1000" y2="308.5" stroke="#ff1f4b" stroke-opacity=".7"/>
-<g font-size="11" fill="#6b7390">
+<rect y="308" width="1000" height="32" fill="#010a04"/>
+<line x1="0" y1="308.5" x2="1000" y2="308.5" stroke="#00ff66" stroke-opacity=".7"/>
+<g font-size="11" fill="#4f8a66">
   <animateTransform attributeName="transform" type="translate" from="0 0" to="-1100 0" dur="34s" repeatCount="indefinite"/>
   <text x="0" y="329" textLength="1100" lengthAdjust="spacing" xml:space="preserve">CLOSE THE WORLD  //  txEn eht nepO  //  NO MATTER WHERE YOU GO, EVERYONE IS CONNECTED  //  PRESENT DAY. PRESENT TIME.  //  </text>
   <text x="1100" y="329" textLength="1100" lengthAdjust="spacing" xml:space="preserve">CLOSE THE WORLD  //  txEn eht nepO  //  NO MATTER WHERE YOU GO, EVERYONE IS CONNECTED  //  PRESENT DAY. PRESENT TIME.  //  </text>
 </g>
 </g>
-<rect x=".75" y=".75" width="998.5" height="338.5" rx="10" fill="none" stroke="#ff1f4b" stroke-opacity=".55" stroke-width="1.5"/>
-<path d="M16 38V16h22M984 38V16H962" fill="none" stroke="#00e5ff" stroke-width="2" stroke-opacity=".85"/>
+<rect x=".75" y=".75" width="998.5" height="338.5" rx="10" fill="none" stroke="#00ff66" stroke-opacity=".55" stroke-width="1.5"/>
+<path d="M16 38V16h22M984 38V16H962" fill="none" stroke="#b6ffd3" stroke-width="2" stroke-opacity=".85"/>
 
 </svg>
