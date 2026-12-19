@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" width="1000" height="150" role="img" aria-label="connection stable - see you in the wired">
+<defs><filter id="glow" x="-5%" y="-50%" width="110%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono","Liberation Mono","Courier New",monospace}</style>
+
+<rect x=".75" y=".75" width="998.5" height="148.5" rx="10" fill="#08080f" stroke="#ff1f4b" stroke-opacity=".55" stroke-width="1.5"/>
+<path d="M0 66H120L135 66L150 26L165 102L180 52L195 66H470L485 66L500 22L515 110L530 48L545 66H820L835 66L850 26L865 102L880 52L895 66H1000" pathLength="1000" fill="none" stroke="#00e5ff" stroke-opacity=".18" stroke-width="2" stroke-linejoin="round"/>
+<path d="M0 66H120L135 66L150 26L165 102L180 52L195 66H470L485 66L500 22L515 110L530 48L545 66H820L835 66L850 26L865 102L880 52L895 66H1000" pathLength="1000" fill="none" stroke="#00e5ff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="230 1000" filter="url(#glow)">
+  <animate attributeName="stroke-dashoffset" from="230" to="-1000" dur="4.5s" repeatCount="indefinite"/>
+</path>
+<text x="500.0" y="128" text-anchor="middle" font-size="12" letter-spacing="4" fill="#6b7390">CONNECTION STABLE  //  SEE YOU IN THE WIRED</text>
+
+</svg>
