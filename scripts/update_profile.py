@@ -927,11 +927,25 @@ def main() -> int:
         return 1
 
     stats = compute_stats(raw, include_private=include_private, mode=mode)
-    # Optional safeguard: if running in Actions WITHOUT GH_STATS_TOKEN and user has private contributions,
-    # still update telemetry & OSS, and only overwrite languages if we found languages (never wipe to empty!).
-    if not stats["languages"] and (root / "assets" / "languages.svg").exists():
-        print("WARNING: No public languages found; keeping existing assets/languages.svg.")
-        assets_dir = root / "assets"
+    # Safeguard: never downgrade a pre-seeded PUB + PRIV language matrix to public-only
+    # when running without GH_STATS_TOKEN (still refresh telemetry & OSS cards).
+    assets_dir = root / "assets"
+    lang_svg_path = assets_dir / "languages.svg"
+    existing_has_priv = (
+        lang_svg_path.exists()
+        and "PUB + PRIV" in lang_svg_path.read_text(encoding="utf-8", errors="ignore")
+    )
+    keep_existing_langs = (
+        (not stats["languages"] and lang_svg_path.exists())
+        or (not include_private and existing_has_priv)
+    )
+    if keep_existing_langs:
+        reason = (
+            "existing languages.svg includes private stats and GH_STATS_TOKEN is not set"
+            if (not include_private and existing_has_priv)
+            else "no public languages found"
+        )
+        print(f"INFO: Keeping existing assets/languages.svg ({reason}).")
         (assets_dir / "telemetry.svg").write_text(render_telemetry_svg(stats, theme), encoding="utf-8")
         (assets_dir / "oss.svg").write_text(render_oss_svg(stats, theme), encoding="utf-8")
     else:
